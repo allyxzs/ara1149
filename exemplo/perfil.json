@@ -1,0 +1,14 @@
+{
+  "name": "Marina (fictional)",
+  "brushingsPerDay": 1,
+  "flossPerWeek": 2,
+  "sugaryDrinksPerDay": 3,
+  "lastDentistMonthsAgo": 18,
+  "bleedingGums": true,
+  "sensitivity": false,
+  "dryMouth": false,
+  "tobacco": false,
+  "orthodontics": false,
+  "painOrSwelling": false,
+  "weeks": 8
+}
